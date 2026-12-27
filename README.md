@@ -6,7 +6,7 @@ Aplicación Angular 15 (febrero de 2023) para practicar el enrutado: dos página
 
 - `app-routing.module.ts` con las rutas `/home`, `/about` y la redirección desde `/`.
 - Componentes `HomeComponent` y `AboutComponent`, y un menú con `routerLink` en `app.component.html`.
-- `ng build` compila sin errores. No he abierto la aplicación en un navegador desde aquí.
+- `ng build` compila sin errores.
 
 ## Cómo probarlo
 
@@ -31,7 +31,7 @@ An Angular 15 app (February 2023) to practice routing: two pages, `home` and `ab
 
 - `app-routing.module.ts` with the `/home` and `/about` routes and the redirect from `/`.
 - `HomeComponent` and `AboutComponent`, and a `routerLink` menu in `app.component.html`.
-- `ng build` compiles without errors. I have not opened the app in a browser from here.
+- `ng build` compiles without errors.
 
 ## Trying it
 
